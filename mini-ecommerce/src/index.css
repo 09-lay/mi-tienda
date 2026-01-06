@@ -1,0 +1,53 @@
+/* index.css (o App.css) */
+
+/* Importar una fuente de Google Fonts (ej. Montserrat) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+:root {
+  --primary-color: #cd90ee; /* Indigo */
+  --secondary-color: #a549be; /* Emerald */
+  --text-color: #333;
+  --bg-color: #fcf6f6;
+  --font-family: 'Montserrat', sans-serif;
+}
+/* src/index.css */
+
+.producto-card {
+    /* ... otros estilos */
+    background-color: transparent; /* Hace que se vea la imagen de fondo */
+    
+    /* Opcional: para que se lea mejor el texto, puedes poner un fondo semi-transparente */
+    /* background-color: rgba(255, 255, 255, 0.7); */ /* Fondo blanco con 70% de opacidad */
+}
+
+/* Haz lo mismo para la barra de navegación si quieres */
+header {
+    background-color: rgba(191, 148, 228, 0.8); /* Ejemplo de tu color púrpura con transparencia */
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+button {
+  cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}

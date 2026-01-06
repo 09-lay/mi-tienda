@@ -1,0 +1,172 @@
+.reels-page {
+  padding: 40px 10px;
+  background-color: #f6f4f7; 
+  min-height: 100vh;
+  text-align: center;
+}
+
+.title {
+  color: rgb(103, 13, 131);
+  margin: 30px 0;
+  font-family: 'Arial', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.video-grid-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.insta-widget-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 325px; 
+  height: 550px; /* Ajustamos altura para que TikTok e Insta se vean similares */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease;
+}
+
+.insta-widget-card:hover {
+  transform: scale(1.02);
+}
+
+.insta-widget-card iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Colores de bordes */
+.border-red { border: 5px solid #ff0000; }
+.border-blue { border: 5px solid #0055ff; }
+.border-purple { border: 5px solid #a832a8; }
+
+/* Borde especial estilo TikTok (Cyan y Rojo) */
+.border-tiktok {
+  border: 5px solid #00f2ea; /* Color cyan de TikTok */
+  box-shadow: 0 0 15px #ff0050; /* Resplandor rojo de TikTok */
+}
+
+/* Línea divisoria */
+.custom-divider {
+  width: 80%;
+  border: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #555, transparent);
+  margin: 40px auto;
+}
+
+.reels-page {
+  padding: 40px 15px;
+  background-color: #fdfafa; 
+  min-height: 100vh;
+  text-align: center;
+}
+
+.title {
+  color: rgb(155, 0, 182);
+  margin: 40px 0 30px;
+  font-family: 'Arial', sans-serif;
+  text-transform: uppercase;
+}
+
+.video-grid-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap; /* Importante para que bajen a la siguiente fila */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.insta-widget-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 325px; 
+  height: 520px; /* Altura ideal para mostrar el "Ver más en Instagram" */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.insta-widget-card iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Colores de bordes alternados */
+.border-red { border: 5px solid #ff0000; }
+.border-blue { border: 5px solid #0055ff; }
+.border-purple { border: 5px solid #a832a8; }
+.border-tiktok { border: 5px solid #00f2ea; box-shadow: 0 0 15px #ff0050; }
+
+.custom-divider {
+  width: 80%;
+  border: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #555, transparent);
+  margin: 60px auto;
+}
+
+.reels-page {
+  padding: 40px 15px;
+  background-color: #ffffff; /* Ajustado a blanco como tu captura de pantalla */
+  min-height: 100vh;
+  text-align: center;
+}
+
+.title {
+  color: #8b298b; /* Color morado similar a tu header */
+  margin: 40px 0 30px;
+  font-family: 'Arial', sans-serif;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.video-grid-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.insta-widget-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 325px; 
+  height: 520px; 
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.insta-widget-card iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Bordes de colores según tus capturas */
+.border-red { border: 5px solid #ff0000; }
+.border-blue { border: 5px solid #0055ff; }
+.border-purple { border: 5px solid #a832a8; }
+
+.border-tiktok { 
+  border: 5px solid #00f2ea; 
+  box-shadow: 0 0 15px rgba(255, 0, 80, 0.4); 
+}
+
+.custom-divider {
+  width: 80%;
+  border: 0;
+  height: 2px;
+  background: #eee;
+  margin: 60px auto;
+}
